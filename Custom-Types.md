@@ -25,7 +25,7 @@ public struct Amount
 }
 ```
 
-Conversion of this type to and from a string can be implemented by providing a `TypeConverter` class similar to the folloowing:
+Conversion of this type to and from a string can be implemented by providing a `TypeConverter` class similar to the following:
 
 ```csharp
 public class AmountConverter : TypeConverter
