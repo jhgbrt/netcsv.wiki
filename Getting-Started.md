@@ -15,7 +15,7 @@ John;Peterson;1980-05-14
 
 ## Reading a CSV file
 
-To read this CSV file, `IDataReader`-style:
+To read this CSV file, `IDataReader`-style, use the `ReadCsv.FromFile` method as follows:
 
 ```csharp
 using System;
@@ -29,7 +29,9 @@ while (reader.Read())
 }   
 ``` 
 
-This approach will read the data as string fields, and convert them on demand to the requested data types. NetCsv also has a facility to define a schema, and read data in a more strongly typed way:
+This approach will read the data as string fields, and convert them on demand to the requested data types. 
+
+NetCsv also has a facility to define a schema, and read data in a strongly typed way. For this, you pass the schema to the `ReadCsv.FromFile` method, and use the `AsEnumerable<T>()` extension method on `IDataReader` to convert csv records to actual classes or records:
 
 ```csharp
 using System;
@@ -47,7 +49,7 @@ foreach (var person in people)
 }   
 ``` 
 
-Here, the schema is defined by a `record Person` with 3 properties. Note that the `CsvFormat` attribute can be used to describe the serialization format of DateTime attributes. The schema is passed to the `ReadCsv.FromFile` method, and the `AsEnumerable` extension method will map the CSV records to actual `Person` records.
+Here, the schema is defined by a `record Person` with 3 properties (regular `classes` are also supported). Note that the `CsvFormat` attribute can be used to describe the serialization format of DateTime attributes. The schema is passed to the `ReadCsv.FromFile` method, and the `AsEnumerable` extension method will map the CSV records to actual `Person` records.
 
 ## Writing a CSV file
 
