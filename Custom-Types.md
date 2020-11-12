@@ -39,7 +39,8 @@ public class AmountConverter : TypeConverter
         if (value is string s) return Amount.Parse(s, culture);
         return base.ConvertFrom(context, culture, value);
     }
-    public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, Type destinationType)
+    public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture,
+                                     object value, Type destinationType)
     {
         if (value is Amount a && destinationType == typeof(string)) return a.ToString(culture);
         return base.ConvertTo(context, culture, value, destinationType);
