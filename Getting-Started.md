@@ -7,8 +7,8 @@ The two entry points to this library are the `ReadCsv` and `WriteCsv` static cla
 For the examples, we're assuming a file called "sample.csv" that contains this data
 
 ```
-FirstName;LastName;BirthDate
-John;Peterson;1980-05-14
+FirstName,LastName,BirthDate
+John,Peterson,1980-05-14
 ```
 
 # Reading a CSV file
