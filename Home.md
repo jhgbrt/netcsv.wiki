@@ -2,3 +2,4 @@ NetCsv is a simple and versatile library for reading and writing CSV data. It de
 
 * [Installation & Getting Started](https://github.com/jhgbrt/netcsv/wiki/Getting-Started)
 * [Working with schemas](https://github.com/jhgbrt/netcsv/wiki/Working-with-schemas)
+* [Custom Types](https://github.com/jhgbrt/netcsv/wiki/Custom-Types)
