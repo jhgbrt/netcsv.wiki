@@ -1,3 +1,5 @@
+> **Outdated (version 4).** See the current documentation at https://jhgbrt.github.io/netcsv/.
+
 NetCsv can read files that contain multiple result sets. For example, say we have a simplified order/orderdetails file, looking like this:
 
 ```

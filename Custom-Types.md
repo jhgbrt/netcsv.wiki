@@ -1,3 +1,5 @@
+> **Outdated (version 4).** See the current documentation at https://jhgbrt.github.io/netcsv/.
+
 You can define custom types for representing columns in your CSV file. NetCsv taps into the TypeDescriptor/TypeConverter ecosystem to realize this.
 
 .NET has a built-in facility to facilitate type conversion, through the [TypeConverter](https://docs.microsoft.com/en-us/dotnet/api/system.componentmodel.typeconverter) class. NetCsv taps into this system when using schema-based csv reading and writing.

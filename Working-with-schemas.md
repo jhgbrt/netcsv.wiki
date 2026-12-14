@@ -1,3 +1,5 @@
+> **Outdated (version 4).** See the current documentation at https://jhgbrt.github.io/netcsv/.
+
 NetCsv has a facility to define a schema for your csv file in code: the `CsvSchema`, which contains a collection of `CsvColumn` instances.
 
 In most cases, you will simply define a class or record to define the schema of your data, but in case that doesn't cut it, you can also manually create a schema using the `CsvSchemaBuilder` class. Suppose again we have a csv file with data that looks like this:

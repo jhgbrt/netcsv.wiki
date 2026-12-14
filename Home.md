@@ -1,8 +1,9 @@
-NOTICE: This documentation is work in progress, and documents version 4 of the library (currently in preview)
+**This wiki is no longer maintained.** The documentation for Net.Code.Csv, including installation instructions, is at **https://jhgbrt.github.io/netcsv/**.
 
-NetCsv is a simple and versatile library for reading and writing CSV data. It defaults to the RFC4180 specification, but given the diversity in formats out there it doesn't force you to stick with that spec.
+The pages below describe version 4 and contain examples that no longer compile against the current version. They are kept for reference only.
 
-* [Installation & Getting Started](Getting-Started): installation, reading & writing
-* [Working with schemas](Working-with-schemas)
-* [Custom Types](Custom-Types)
-* [Custom Formatting](Custom-formatting)
+* [Installation & Getting Started](Getting-Started) — now [Install](https://jhgbrt.github.io/netcsv/INSTALL.html) and [Quickstart](https://jhgbrt.github.io/netcsv/QUICKSTART.html)
+* [Working with schemas](Working-with-schemas) — now [Schemas](https://jhgbrt.github.io/netcsv/SCHEMAS.html)
+* [Custom Types](Custom-Types) — now [Custom types](https://jhgbrt.github.io/netcsv/CUSTOM_TYPES.html)
+* [Custom Formatting](Custom-formatting) — now [Reading into your own types](https://jhgbrt.github.io/netcsv/TYPED_READING.html#dates-times-and-booleans-in-other-formats)
+* [Multiple result sets](Multiple-result-sets) — now [Multiple result sets](https://jhgbrt.github.io/netcsv/MULTIPLE_RESULT_SETS.html)

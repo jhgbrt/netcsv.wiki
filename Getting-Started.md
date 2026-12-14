@@ -1,3 +1,5 @@
+> **Outdated (version 4).** See the current documentation at https://jhgbrt.github.io/netcsv/.
+
 # Installation
 
 The nuget package is called [Net.Code.Csv](https://www.nuget.org/packages/Net.Code.Csv). After installing this package, you can start reading and writing Csv data.
